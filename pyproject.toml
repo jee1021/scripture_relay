@@ -1,0 +1,18 @@
+[project]
+name = "scripture-relay"
+version = "3.13"
+description = ""
+authors = [
+    {name = "jee1021",email = "dlawldnjs460@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "django-ninja==1.5.3",
+
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
